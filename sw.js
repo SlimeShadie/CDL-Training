@@ -1,5 +1,5 @@
 /* CA CDL Class A Study — service worker */
-const CACHE = 'ca-cdl-study-v34';
+const CACHE = 'ca-cdl-study-v35';
 const ASSETS = [
   './',
   './index.html',
